@@ -6,6 +6,9 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-red)
 ![Scikit-Learn](https://img.shields.io/badge/ML-Scikit--Learn-orange)
 
+## 🚀 Live Demo
+**Try the app here:** [https://ankit-kumar77-mental-health-project-app-tfohc0.streamlit.app/](https://ankit-kumar77-mental-health-project-app-tfohc0.streamlit.app/)
+
 ## 🚀 Project Overview
 
 Developed for the **EY Hackathon**, this project analyzes mental health survey data from the tech industry. It goes beyond simple analysis by offering a **predictive engine** that can assess an individual's risk of a mental health disorder and their likelihood of seeking treatment.
